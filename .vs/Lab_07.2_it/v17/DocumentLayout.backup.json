@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4A16067-0EB5-F4C2-E120-6515AEA23566}|UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.vcxproj|C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E4A16067-0EB5-F4C2-E120-6515AEA23566}|UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.vcxproj|solutionrelative:UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7BF3D26E-5A48-45F0-876B-291E1EB65DA6}|Lab_07.2_it\\Lab_07.2_it.vcxproj|C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\Lab_07.2_it\\Lab_07.2_it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7BF3D26E-5A48-45F0-876B-291E1EB65DA6}|Lab_07.2_it\\Lab_07.2_it.vcxproj|solutionrelative:Lab_07.2_it\\Lab_07.2_it.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_07.2_it.cpp",
+              "DocumentMoniker": "C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\Lab_07.2_it\\Lab_07.2_it.cpp",
+              "RelativeDocumentMoniker": "Lab_07.2_it\\Lab_07.2_it.cpp",
+              "ToolTip": "C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\Lab_07.2_it\\Lab_07.2_it.cpp",
+              "RelativeToolTip": "Lab_07.2_it\\Lab_07.2_it.cpp",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswFIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-05T21:35:44.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest_Lab_07.2_it.cpp",
+              "DocumentMoniker": "C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp",
+              "RelativeDocumentMoniker": "UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp",
+              "ToolTip": "C:\\Users\\lukal\\source\\repos\\Lab_07.2_it\\UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp",
+              "RelativeToolTip": "UnitTest_Lab_07.2_it\\UnitTest_Lab_07.2_it.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-05T22:19:51.701Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
